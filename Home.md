@@ -6,7 +6,7 @@ Si necesitas descargar vídeos, gestionar tus archivos multimedia y mantener tod
 
 Hemos diseñado esta guía paso a paso para que puedas empezar a usar la aplicación en cuestión de minutos, sin necesidad de tener conocimientos técnicos previos.
 
-## 🚀 ¿Qué puedes hacer con [Nombre de la App]?
+## 🚀 ¿Qué puedes hacer con YourDownload?
 
 Nuestra aplicación te permite tener el control total de tu biblioteca multimedia en una sola pantalla:
 
