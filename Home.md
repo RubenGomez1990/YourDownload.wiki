@@ -20,7 +20,7 @@ Nuestra aplicación te permite tener el control total de tu biblioteca multimedi
 
 Para no perderte, te recomendamos seguir el manual en este orden. Haz clic en los enlaces para ir a cada sección:
 
-1. **[⚙️ Instalación y Primeros Pasos](https://github.com/RubenGomez1990/YourDownload/wiki/Instalaci%C3%B3n-&-Primeros-Pasos)** Descubre cómo descargar y arrancar la aplicación en tu PC.
+1. **[⚙️ Instalación y Primeros Pasos](https://github.com/RubenGomez1990/YourDownload/wiki/Instalaci%C3%B3n-&-Primeros-Pasos)** : Descubre cómo descargar y arrancar la aplicación en tu PC.
 2. **[🔑 Cómo iniciar sesión]:** Conecta tu cuenta para empezar a descargar.
 3. **[📺 Guía de la Biblioteca y Descargas]:** Aprende a descargar y organizar tus vídeos.
 4. **[🛠️ Solución de Problemas (FAQ)]:** ¿Algo no funciona o la descarga no avanza? Aquí te damos la solución rápida.
