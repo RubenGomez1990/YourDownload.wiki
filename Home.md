@@ -31,3 +31,6 @@ Para no perderte, te recomendamos seguir el manual en este orden. Haz clic en lo
 
 ---
 *Si encuentras algún error o tienes alguna sugerencia sobre esta documentación, no dudes en abrir un [Issue](https://github.com/RubenGomez1990/YourDownload/issues) en este repositorio.*
+
+---
+Siguiente Paso: 1. **[🔑 Cómo iniciar sesión](https://github.com/RubenGomez1990/YourDownload/wiki/1.-Como-Iniciar-Sesi%C3%B3n)
