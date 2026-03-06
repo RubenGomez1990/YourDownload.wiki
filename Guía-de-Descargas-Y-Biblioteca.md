@@ -17,7 +17,7 @@ Sigue estos sencillos pasos para realizar tu primera descarga:
    * `mp3 (audio only)`: Ideal si solo quieres extraer la música, una charla o un podcast.
 4. **Comprueba la ruta:** Revisa que la ruta en el apartado **Saved at** es correcta.
 5. **¡A descargar!:** Haz clic en el gran botón azul **Download** situado en la parte derecha.
-6. **Sincronización automática (Botón On/Off):** En la esquina superior derecha de la ventana verás un pequeño icono de encendido. Al pulsarlo, activas o desactivas el proceso en segundo plano que sincroniza automáticamente tu biblioteca con la nube. Si lo dejas encendido (verde), la aplicación se encargará de mantener tus archivos actualizados.
+6. **<img width="24" height="24" style="vertical-align: middle;" alt="Icono On" src="https://github.com/user-attachments/assets/7b61d986-de35-45bd-a6b8-9d0da2726441" /> / <img width="24" height="24" style="vertical-align: middle;" alt="Icono Off" src="https://github.com/user-attachments/assets/cf44bab6-9249-499b-b552-8b3342a091e8" />**Sincronización automática (Botón On/Off):** En la esquina superior derecha de la ventana verás un pequeño icono de encendido. Al pulsarlo, activas o desactivas el proceso en segundo plano que sincroniza automáticamente tu biblioteca con la nube. Si lo dejas encendido (verde), la aplicación se encargará de mantener tus archivos actualizados.
 
 ---
 
@@ -46,9 +46,9 @@ La tabla principal te muestra todos tus archivos con información detallada (nom
 ### 🛠️ Herramientas de gestión (Barra inferior)
 En la parte de abajo tienes todos los controles para organizar y mover tus archivos:
 
-* **Buscador y Filtros:** Usa el menú desplegable **Filter** para ver solo un tipo de archivo (ej. MP4 o MP3) o escribe en la barra **Search by name...** para encontrar un vídeo concreto al instante.
-* 🔄 **Actualizar (Flechas verdes):** Refresca la lista para comprobar si hay cambios recientes.
-* 📤 **Subir (Flecha verde hacia arriba):** Sube un archivo de tu PC local a tu cuenta en la nube.
-* 📥 **Descargar (Flecha azul hacia abajo):** Selecciona un archivo que esté en la nube (*Network Only*) y descárgalo a tu disco duro local.
-* 🗑️ **Eliminar (Papelera roja):** Borra el archivo seleccionado de tu biblioteca.
-* ⬅️ **Volver (Flecha azul derecha):** Cierra el gestor y vuelve a la pantalla principal de descargas.
+* **<img width="24" height="24" style="vertical-align: middle;" alt="Icono Buscar" src="https://github.com/user-attachments/assets/202a7e9f-4f54-4bc9-9f6a-5d8ee3953043" />**Buscador y Filtros:** Usa el menú desplegable **Filter** para ver solo un tipo de archivo (ej. MP4 o MP3) o escribe en la barra **Search by name...** para encontrar un vídeo concreto al instante.
+*  **<img width="24" height="24" style="vertical-align: middle;" alt="Icono Actualizar" src="https://github.com/user-attachments/assets/d503dbb7-6568-46f4-ac5a-597ec01ddf9d" /> **Actualizar (Flechas verdes):** Refresca la lista para comprobar si hay cambios recientes.
+* **<img width="24" height="24" style="vertical-align: middle;" alt="Icono Subir" src="https://github.com/user-attachments/assets/bd84c8ef-d29e-40c7-bc50-8635aac48cb8" /> **Subir (Flecha verde hacia arriba):** Sube un archivo de tu PC local a tu cuenta en la nube.
+* **<img width="24" height="24" style="vertical-align: middle;" alt="Icono Descargar" src="https://github.com/user-attachments/assets/428fea7c-c80c-4762-8787-87c25d3c6e5b" /> **Descargar (Flecha azul hacia abajo):** Selecciona un archivo que esté en la nube (*Network Only*) y descárgalo a tu disco duro local.
+* **<img width="24" height="24" style="vertical-align: middle;" alt="Icono On/Off" src="https://github.com/user-attachments/assets/6b226c36-ae01-44e9-b478-18f03a54996f" />  **Eliminar (Papelera roja):** Borra el archivo seleccionado de tu biblioteca.
+* **<img width="24" height="24" style="vertical-align: middle;" alt="Icono Flecha Atrás" src="https://github.com/user-attachments/assets/d8a74a23-3253-4d69-8220-9254caf56455" /> **Volver (Flecha azul derecha):** Cierra el gestor y vuelve a la pantalla principal de descargas.
