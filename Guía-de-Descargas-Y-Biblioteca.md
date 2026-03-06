@@ -57,4 +57,4 @@ En la parte de abajo tienes todos los controles para organizar y mover tus archi
 
 ---
 
-Paso Anterior: **[⚙️ Instalación & Primeros Pasos](https://github.com/RubenGomez1990/YourDownload/wiki/Instalaci%C3%B3n-&-Primeros-Pasos):**
+Paso Anterior: **[⚙️ Instalación & Primeros Pasos](https://github.com/RubenGomez1990/YourDownload/wiki/Instalaci%C3%B3n-&-Primeros-Pasos)**
