@@ -54,3 +54,7 @@ En la parte de abajo tienes todos los controles para organizar y mover tus archi
 * **<img width="24" height="24" style="vertical-align: middle;" alt="Icono Descargar" src="https://github.com/user-attachments/assets/428fea7c-c80c-4762-8787-87c25d3c6e5b" /> **Descargar (Flecha azul hacia abajo):** Selecciona un archivo que esté en la nube (*Network Only*) y descárgalo a tu disco duro local.
 * **<img width="24" height="24" style="vertical-align: middle;" alt="Icono On/Off" src="https://github.com/user-attachments/assets/6b226c36-ae01-44e9-b478-18f03a54996f" />  **Eliminar (Papelera roja):** Borra el archivo seleccionado de tu biblioteca.
 * **<img width="24" height="24" style="vertical-align: middle;" alt="Icono Flecha Atrás" src="https://github.com/user-attachments/assets/d8a74a23-3253-4d69-8220-9254caf56455" /> **Volver (Flecha azul derecha):** Cierra el gestor y vuelve a la pantalla principal de descargas.
+
+---
+
+Paso Anterior: **[⚙️ Instalación & Primeros Pasos](https://github.com/RubenGomez1990/YourDownload/wiki/Instalaci%C3%B3n-&-Primeros-Pasos):**
