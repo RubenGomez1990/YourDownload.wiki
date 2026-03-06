@@ -25,6 +25,8 @@ Sigue estos sencillos pasos para realizar tu primera descarga:
 
 Una vez inicies la descarga, la zona inferior de la ventana te mantendrá informado:
 
+<img width="824" height="77" alt="Image" src="https://github.com/user-attachments/assets/70b8b0b8-139a-4456-a3b8-07f8197e2cb5" />
+
 * **Barra de estado (Completed):** Te mostrará el porcentaje de progreso en tiempo real.
 * **Mensajes de estado:** Justo debajo, verás el estado exacto del proceso (por ejemplo, *Successfully saved to your library* cuando haya terminado).
 * **Botón Log:** Si necesitas ver el registro técnico exacto de la descarga (muy útil si algo falla), pulsa este botón.
