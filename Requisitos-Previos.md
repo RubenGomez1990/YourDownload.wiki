@@ -10,3 +10,7 @@ Antes de empezar con la instalación y para poder compilar el proyecto correctam
   * [FFmpeg y FFprobe](http://github.com/yt-dlp/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip): Las herramientas de procesamiento necesarias para convertir los vídeos y extraer el audio de forma impecable.
 
 ---
+
+Vuelta a Home: [Home](https://github.com/RubenGomez1990/YourDownload/wiki)
+
+Primeros Pasos: [Como iniciar Sesión](https://github.com/RubenGomez1990/YourDownload/wiki/1.-Como-Iniciar-Sesi%C3%B3n)
