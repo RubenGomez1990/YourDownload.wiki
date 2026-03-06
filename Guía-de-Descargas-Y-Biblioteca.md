@@ -17,7 +17,7 @@ Sigue estos sencillos pasos para realizar tu primera descarga:
    * `mp3 (audio only)`: Ideal si solo quieres extraer la música, una charla o un podcast.
 4. **Comprueba la ruta:** Revisa que la ruta en el apartado **Saved at** es correcta.
 5. **¡A descargar!:** Haz clic en el gran botón azul **Download** situado en la parte derecha.
-6. **<img width="24" height="24" style="vertical-align: middle;" alt="Icono On" src="https://github.com/user-attachments/assets/7b61d986-de35-45bd-a6b8-9d0da2726441" /> / <img width="24" height="24" style="vertical-align: middle;" alt="Icono Off" src="https://github.com/user-attachments/assets/cf44bab6-9249-499b-b552-8b3342a091e8" />**Sincronización automática (Botón On/Off):** En la esquina superior derecha de la ventana verás un pequeño icono de encendido. Al pulsarlo, activas o desactivas el proceso en segundo plano que sincroniza automáticamente tu biblioteca con la nube. Si lo dejas encendido (verde), la aplicación se encargará de mantener tus archivos actualizados.
+6. <img width="24" height="24" style="vertical-align: middle;" alt="Icono On" src="https://github.com/user-attachments/assets/7b61d986-de35-45bd-a6b8-9d0da2726441" /> / <img width="24" height="24" style="vertical-align: middle;" alt="Icono Off" src="https://github.com/user-attachments/assets/cf44bab6-9249-499b-b552-8b3342a091e8" />**Sincronización automática (Botón On/Off):** En la esquina superior derecha de la ventana verás un pequeño icono de encendido. Al pulsarlo, activas o desactivas el proceso en segundo plano que sincroniza automáticamente tu biblioteca con la nube. Si lo dejas encendido (verde), la aplicación se encargará de mantener tus archivos actualizados.
 
 ---
 
