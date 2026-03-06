@@ -26,7 +26,7 @@ REQUISITOS PREVIOS
 2. **[⚙️ Instalación & Primeros Pasos](https://github.com/RubenGomez1990/YourDownload/wiki/Instalaci%C3%B3n-&-Primeros-Pasos)**: Descubre cómo descargar y arrancar la aplicación en tu PC.
 3. **[📺 Guía de la Biblioteca y Descargas](https://github.com/RubenGomez1990/YourDownload/wiki/Gu%C3%ADa-de-Descargas-Y-Biblioteca)**: Aprende a descargar y organizar tus vídeos.
 4. **[🛠️ Solución de Problemas (FAQ)](https://github.com/RubenGomez1990/YourDownload/wiki/4.-Soluci%C3%B3n-de-Problemas-(FAQ))**: ¿Algo no funciona o la descarga no avanza? Aquí te damos la solución rápida.
-
+5. **[Acerca de YourDownload y Créditos]
 
 <img width="1003" height="318" alt="Image" src="https://github.com/user-attachments/assets/0ea0a246-32c0-4cb8-b5fd-c98d14d9c653" />
 
