@@ -17,7 +17,7 @@ Sigue estos sencillos pasos para realizar tu primera descarga:
    * `mp3 (audio only)`: Ideal si solo quieres extraer la música, una charla o un podcast.
 4. **Comprueba la ruta:** Revisa que la ruta en el apartado **Saved at** es correcta.
 5. **¡A descargar!:** Haz clic en el gran botón azul **Download** situado en la parte derecha.
-6. * **Sincronización automática (Botón On/Off):** En la esquina superior derecha de la ventana verás un pequeño icono de encendido. Al pulsarlo, activas o desactivas el proceso en segundo plano que sincroniza automáticamente tu biblioteca con la nube. Si lo dejas encendido (verde), la aplicación se encargará de mantener tus archivos actualizados.
+6. **Sincronización automática (Botón On/Off):** En la esquina superior derecha de la ventana verás un pequeño icono de encendido. Al pulsarlo, activas o desactivas el proceso en segundo plano que sincroniza automáticamente tu biblioteca con la nube. Si lo dejas encendido (verde), la aplicación se encargará de mantener tus archivos actualizados.
 
 ---
 
