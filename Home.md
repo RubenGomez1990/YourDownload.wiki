@@ -21,7 +21,7 @@ Nuestra aplicación te permite tener el control total de tu biblioteca multimedi
 Para no perderte, te recomendamos seguir el manual en este orden. Haz clic en los enlaces para ir a cada sección:
 
 REQUISITOS PREVIOS  
-**[🔧 Requisitos Previos](https://github.com/RubenGomez1990/YourDownload/wiki/5.-Requisitos-Previos)**: ¿Qué necesito para que funcione? 
+**[🔧 Requisitos Previos](https://github.com/RubenGomez1990/YourDownload/wiki/Requisitos-Previos)**: ¿Qué necesito para que funcione? 
 1. **[🔑 Cómo iniciar sesión](https://github.com/RubenGomez1990/YourDownload/wiki/1.-Como-Iniciar-Sesi%C3%B3n)**: Conecta tu cuenta para empezar a descargar.
 2. **[⚙️ Instalación & Primeros Pasos](https://github.com/RubenGomez1990/YourDownload/wiki/Instalaci%C3%B3n-&-Primeros-Pasos)**: Descubre cómo descargar y arrancar la aplicación en tu PC.
 3. **[📺 Guía de la Biblioteca y Descargas](https://github.com/RubenGomez1990/YourDownload/wiki/Gu%C3%ADa-de-Descargas-Y-Biblioteca)**: Aprende a descargar y organizar tus vídeos.
